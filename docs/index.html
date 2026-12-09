@@ -65,6 +65,14 @@ footer{border-top:1px solid var(--ln);padding:44px 0;color:var(--t2);font-size:1
 .resume-empty{display:block;font-size:11px;color:#8391a4}
 #rs>p.resume-empty{margin:0}
 #rs .cv-download-disabled:disabled{opacity:.55;cursor:not-allowed;box-shadow:none;transform:none}
+.resume-card{transition:border-color .35s ease,box-shadow .35s ease}
+.resume-card:hover,.resume-card:focus-within{border-color:rgba(84,223,255,.58);box-shadow:0 0 28px rgba(84,223,255,.12),inset 0 0 28px rgba(84,223,255,.035)}
+.resume-art{transition:transform .4s ease,border-color .35s ease,box-shadow .35s ease}
+.resume-card:hover .resume-art,.resume-card:focus-within .resume-art{transform:rotate(3deg) translateY(-2px);border-color:rgba(84,223,255,.65);box-shadow:0 0 35px rgba(84,223,255,.2),0 0 70px rgba(67,139,255,.12)}
+#rs a.btn{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+#rs a.btn:hover,#rs a.btn:focus-visible{transform:translateY(-3px);border-color:var(--c);box-shadow:0 0 18px rgba(84,223,255,.35),0 0 40px rgba(67,139,255,.2)}
+#rs .cv-download-disabled:disabled:hover{border-color:rgba(84,223,255,.45);box-shadow:0 0 18px rgba(84,223,255,.16)}
+
 @media(max-width:760px){.resume-section{padding:20px 0 90px}.resume-card{padding:38px 25px;min-height:450px;align-items:flex-start}.resume-copy h2{font-size:43px}.resume-art{position:absolute;width:140px;height:150px;right:25px;bottom:28px;opacity:.55}.resume-art>span{font-size:56px}}
 </style></head><body>
 <div id="ld" role="status" aria-label="Loading"><div class="wm" aria-hidden="true"><span style="--i:0">M</span><span style="--i:1">E</span><span style="--i:2">H</span><span style="--i:3">A</span><span style="--i:4">R</span></div><i></i><small>CRAFTING YOUR EXPERIENCE</small></div>
