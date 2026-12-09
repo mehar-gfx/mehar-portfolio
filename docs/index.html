@@ -74,6 +74,11 @@ footer{border-top:1px solid var(--ln);padding:44px 0;color:var(--t2);font-size:1
 #rs .cv-download-disabled:disabled:hover{border-color:rgba(84,223,255,.45);box-shadow:0 0 18px rgba(84,223,255,.16)}
 
 @media(max-width:760px){.resume-section{padding:20px 0 90px}.resume-card{padding:38px 25px;min-height:450px;align-items:flex-start}.resume-copy h2{font-size:43px}.resume-art{position:absolute;width:140px;height:150px;right:25px;bottom:28px;opacity:.55}.resume-art>span{font-size:56px}}
+
+/* Hover glow for individual service cards */
+#sv>.sv{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background .28s ease}
+#sv>.sv:hover{transform:translateY(-4px);border-color:rgba(84,223,255,.62);background:linear-gradient(145deg,#131f32,#0c131e);box-shadow:0 0 26px rgba(84,223,255,.16),inset 0 0 22px rgba(84,223,255,.04)}
+#sv>.sv:hover span{filter:drop-shadow(0 0 8px rgba(84,223,255,.72))}
 </style></head><body>
 <div id="ld" role="status" aria-label="Loading"><div class="wm" aria-hidden="true"><span style="--i:0">M</span><span style="--i:1">E</span><span style="--i:2">H</span><span style="--i:3">A</span><span style="--i:4">R</span></div><i></i><small>CRAFTING YOUR EXPERIENCE</small></div>
 <div id="cu"></div>
