@@ -1,7 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MEHAR GFX — Graphic Designer & Video Editor</title><meta name="description" content="Creative Graphic Designer & Video Editor focused on transforming ideas into powerful visual experiences."><meta property="og:title" content="MEHAR GFX"><meta property="og:type" content="website"><link rel="canonical" href="https://mehar-gfx.github.io/mehar-portfolio/"><meta name="theme-color" content="#080B12">
+<title>MEHAR GFX — Graphic Designer & Video Editor</title><meta name="description" content="Creative Graphic Designer & Video Editor focused on transforming ideas into powerful visual experiences."><meta property="og:title" content="MEHAR GFX"><meta property="og:type" content="website"><link rel="canonical" href="https://mehar-gfx.github.io/mehar-portfolio/"><meta name="theme-color" content="#080B12"><script>try{document.documentElement.dataset.theme=localStorage.getItem("mehar-gfx-theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
 <style>
-:root{--bg:#080B12;--bg2:#101827;--c:#54DFFF;--b:#438BFF;--t:#fff;--t2:#A0A9B8;--ln:#1c2740;scroll-behavior:smooth}
+:root{color-scheme:dark;--bg:#080B12;--bg2:#101827;--c:#54DFFF;--b:#438BFF;--t:#fff;--t2:#A0A9B8;--ln:#1c2740;--nav-bg:#080b12cc;--section-bg:#0a0f19;--about-bg:linear-gradient(145deg,#101827,#16294a);--project-bg:linear-gradient(135deg,#101827,#1b3563);--resume-bg:linear-gradient(105deg,#101827,#0c131e 70%);scroll-behavior:smooth}
+:root[data-theme="light"]{color-scheme:light;--bg:#f7f9fc;--bg2:#fff;--c:#087e9b;--b:#326ddb;--t:#182230;--t2:#596579;--ln:#dce3ed;--nav-bg:rgba(255,255,255,.9);--section-bg:#eef3f8;--about-bg:linear-gradient(145deg,#fff,#e8f0f6);--project-bg:linear-gradient(135deg,#e9eff7,#d9e6f4);--resume-bg:linear-gradient(105deg,#fff,#edf3f8 70%)}
 *{box-sizing:border-box;margin:0}html,body{overflow-x:hidden}
 body{background:var(--bg);color:var(--t);font:400 16px/1.65 "Segoe UI",Inter,system-ui,sans-serif}
 a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--c);outline-offset:3px}
@@ -17,11 +18,11 @@ h2{font-size:clamp(30px,5vw,48px);line-height:1.05;margin-bottom:34px;font-weigh
 #ld i:after{content:"";position:absolute;top:0;bottom:0;width:40%;background:linear-gradient(90deg,var(--c),var(--b));animation:ln 1.3s ease-in-out infinite}
 #ld small{color:var(--t2);letter-spacing:.3em;font-size:11px}
 @keyframes in{to{opacity:1;transform:none}}@keyframes sw{to{transform:translateX(120%)}}@keyframes ln{from{left:-40%}to{left:100%}}
-nav{position:fixed;top:0;left:0;right:0;z-index:20;background:#080b12cc;backdrop-filter:blur(12px);border-bottom:1px solid var(--ln)}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--nav-bg);backdrop-filter:blur(12px);border-bottom:1px solid var(--ln)}
 nav .w{display:flex;align-items:center;justify-content:space-between;height:64px}
 .wm.s{font-weight:900;letter-spacing:.14em;font-size:20px}.wm.s b{color:var(--c)}
 nav ul{list-style:none;display:flex;gap:26px;padding:0;color:var(--t2);font-size:14px}nav ul a:hover{color:var(--c)}
-#mb{display:none;background:0;border:1px solid var(--ln);color:var(--t);padding:8px 12px;border-radius:8px;font:inherit}
+#mb{display:none;background:0;border:1px solid var(--ln);color:var(--t);padding:8px 12px;border-radius:8px;font:inherit}.theme-toggle{width:40px;height:40px;display:grid;place-items:center;flex:none;background:transparent;border:1px solid var(--ln);border-radius:50%;color:var(--t);cursor:pointer;transition:color .25s,border-color .25s,background-color .25s,transform .25s}.theme-toggle:hover{color:var(--c);border-color:var(--c);transform:rotate(-8deg)}.theme-toggle svg{width:19px;height:19px}.theme-toggle .sun-icon{display:none}:root[data-theme="light"] .theme-toggle .moon-icon{display:none}:root[data-theme="light"] .theme-toggle .sun-icon{display:block}
 .hero{min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;padding-top:64px}
 .hero:before{content:"";position:absolute;width:640px;height:640px;right:-160px;top:8%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#54dfff44,#438bff22 45%,transparent 70%);animation:fl 14s ease-in-out infinite alternate}
 .hero:after{content:"";position:absolute;width:260px;height:260px;left:6%;bottom:8%;border:1px solid #438bff55;border-radius:38% 62% 55% 45%;transform:rotate(18deg);animation:fl 11s ease-in-out infinite alternate-reverse}
@@ -34,11 +35,11 @@ nav ul{list-style:none;display:flex;gap:26px;padding:0;color:var(--t2);font-size
 .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
 .sv{padding:26px;background:var(--bg2);border:1px solid var(--ln);border-radius:14px}.sv span{color:var(--c);font-size:26px}.sv h3{font-size:22px;margin:10px 0 6px}.sv p{color:var(--t2);font-size:15px}
 .ab{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:48px;align-items:center}
-.ab .im{aspect-ratio:4/5;border-radius:16px;background:linear-gradient(145deg,var(--bg2),#16294a);border:1px solid var(--ln);overflow:hidden}.ab img{width:100%;height:100%;object-fit:cover}
+.ab .im{aspect-ratio:4/5;border-radius:16px;background:var(--about-bg);border:1px solid var(--ln);overflow:hidden}.ab img{width:100%;height:100%;object-fit:cover}
 .ab p{color:var(--t2);margin-bottom:14px;white-space:pre-line}.tg{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tg b{font-weight:500;font-size:13px;padding:6px 14px;border:1px solid var(--ln);border-radius:999px;color:var(--c)}
 .fl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}.fl button{background:0;border:1px solid var(--ln);color:var(--t2);padding:8px 16px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}.fl button.on,.fl button:hover{color:#06101c;background:var(--c);border-color:var(--c)}
 .pj{display:block;border-radius:14px;overflow:hidden;background:var(--bg2);border:1px solid var(--ln);transition:.3s}.pj:hover{transform:translateY(-4px);border-color:var(--b)}
-.pj .th{aspect-ratio:4/3;background:linear-gradient(135deg,#101827,#1b3563);overflow:hidden}.pj img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.pj:hover img{transform:scale(1.06)}
+.pj .th{aspect-ratio:4/3;background:var(--project-bg);overflow:hidden}.pj img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.pj:hover img{transform:scale(1.06)}
 .pj div.tx{padding:16px 18px}.pj small{color:var(--c);font-size:12px}.pj h3{font-size:20px}.pj p{color:var(--t2);font-size:14px}
 .ct{display:flex;align-items:center;justify-content:space-between;padding:22px;background:var(--bg2);border:1px solid var(--ln);border-radius:14px;transition:.25s}a.ct:hover{border-color:var(--c);box-shadow:0 0 24px #54dfff22}.ct.off{opacity:.5}.ct small{color:var(--t2)}
 footer{border-top:1px solid var(--ln);padding:44px 0;color:var(--t2);font-size:14px}footer .w{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}#fs a{margin-right:14px}
@@ -48,9 +49,15 @@ footer{border-top:1px solid var(--ln);padding:44px 0;color:var(--t2);font-size:1
 @media(max-width:760px){nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:18px 22px;border-bottom:1px solid var(--ln)}nav ul.o{display:flex}#mb{display:block}.ab{grid-template-columns:1fr}section{padding:70px 0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}#ld .wm span{opacity:1;transform:none}.rv{opacity:1;transform:none}#cu{display:none!important}}
 
+/* Theme transitions and light palette; dark palette remains the original default */
+body,nav,nav ul,#mb,.theme-toggle,section,.sv,.pj,.ct,.fl button,.resume-card,.resume-art,.ab .im,footer{transition:background-color .3s ease,color .3s ease,border-color .3s ease,box-shadow .3s ease}
+:root[data-theme="light"] section#services,:root[data-theme="light"] section#resume{background:var(--section-bg)!important}
+:root[data-theme="light"] .resume-copy h2 em{-webkit-text-stroke-color:rgba(24,34,48,.55)}
+:root[data-theme="light"] .resume-empty{color:#66758a}
+:root[data-theme="light"] #sv>.sv:hover{background:linear-gradient(145deg,#fff,#edf5f8);box-shadow:0 0 26px rgba(8,126,155,.13),inset 0 0 22px rgba(8,126,155,.025)}
 /* CV section copied from the original MEHAR GFX portfolio */
 .resume-section{padding:20px 0 135px}
-.resume-card{min-height:330px;border:1px solid var(--ln);background:linear-gradient(105deg,#101827,#0c131e 70%);display:flex;justify-content:space-between;align-items:center;padding:55px 8%;position:relative;overflow:hidden}
+.resume-card{min-height:330px;border:1px solid var(--ln);background:var(--resume-bg);display:flex;justify-content:space-between;align-items:center;padding:55px 8%;position:relative;overflow:hidden}
 .resume-copy{max-width:450px;position:relative;z-index:1}
 .cv-kicker{font:10px "DM Mono",monospace;letter-spacing:.12em;color:var(--t2)}
 .resume-copy h2{font-size:48px;line-height:1.02;margin:17px 0 0}
@@ -82,7 +89,7 @@ footer{border-top:1px solid var(--ln);padding:44px 0;color:var(--t2);font-size:1
 </style></head><body>
 <div id="ld" role="status" aria-label="Loading"><div class="wm" aria-hidden="true"><span style="--i:0">M</span><span style="--i:1">E</span><span style="--i:2">H</span><span style="--i:3">A</span><span style="--i:4">R</span></div><i></i><small>CRAFTING YOUR EXPERIENCE</small></div>
 <div id="cu"></div>
-<nav><div class="w"><a href="#home" class="wm s">MEHAR<b> GFX</b></a><button id="mb" aria-expanded="false">Menu</button><ul id="nv"><li><a href="#about">About</a><li><a href="#services">Services</a><li><a href="#work">Portfolio</a><li><a href="#resume">Resume</a><li><a href="#contact">Contact</a></ul></div></nav>
+<nav><div class="w"><a href="#home" class="wm s">MEHAR<b> GFX</b></a><button id="mb" aria-expanded="false">Menu</button><ul id="nv"><li><a href="#about">About</a><li><a href="#services">Services</a><li><a href="#work">Portfolio</a><li><a href="#resume">Resume</a><li><a href="#contact">Contact</a></ul><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 15.4A8.5 8.5 0 0 1 8.6 3.7 8.6 8.6 0 1 0 20.3 15.4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div></nav>
 <main>
 <header class="hero" id="home"><div class="w"><h1>CRAFTING VISUALS.<em>CREATING IMPACT.</em></h1><p>Creative Graphic Designer & Video Editor focused on transforming ideas into powerful visual experiences.</p><a class="btn p" href="#work">View My Work</a><a class="btn" href="#contact">Contact Me</a></div></header>
 <section id="about"><div class="w rv"><h2>About me</h2><div class="ab"><div class="im" id="aim"></div><div><p id="ai"></p><p id="abio"></p><div class="tg" id="sk"></div></div></div></div></section>
@@ -128,4 +135,9 @@ addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){tx=e.clientX;ty=e
 const ready=new Promise(r=>document.readyState==='complete'?r():addEventListener('load',r)),min=new Promise(r=>setTimeout(r,1500));
 Promise.resolve({settings:{resume_url:'./Jahanzaib.pdf',about_image:'./about-me.jpg',whatsapp:'923074453641',email:'jahanzaib.gfx@gmail.com',linkedin:'https://www.linkedin.com/in/jahanzaib-graphics',instagram:'https://www.instagram.com/jahanzaib_gfx'},items:[{kind:'service',title:'Graphic Design',body:'Posters, flyers and print-ready artwork.',icon:'◆'},{kind:'service',title:'Social Media Design',body:'Consistent, scroll-stopping posts and stories.',icon:'▣'},{kind:'service',title:'Branding & Visual Identity',body:'Logos, colours and type that make a brand recognisable.',icon:'✦'},{kind:'service',title:'Video Editing',body:'Clean cuts, pacing and colour for short and long form.',icon:'▶'},{kind:'service',title:'Logo Design',body:'Distinctive logos that make your brand instantly recognizable.',icon:'◈'},{kind:'service',title:'Creative Content Design',body:'Concept-led visuals for campaigns and channels.',icon:'✺'}]}).then(draw).then(()=>Promise.all([ready,min])).then(()=>$('#ld').classList.add('x'));
 setTimeout(()=>$('#ld').classList.add('x'),6000);
+</script><script>
+const themeToggle=document.querySelector('#theme-toggle'),themeColor=document.querySelector('meta[name="theme-color"]');
+function applyTheme(theme){const light=theme==='light';document.documentElement.dataset.theme=light?'light':'dark';themeToggle.setAttribute('aria-label',light?'Switch to dark mode':'Switch to light mode');themeToggle.title=light?'Switch to dark mode':'Switch to light mode';themeColor.content=light?'#f7f9fc':'#080B12'}
+applyTheme(document.documentElement.dataset.theme||'dark');
+themeToggle.addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';applyTheme(next);try{localStorage.setItem('mehar-gfx-theme',next)}catch(e){}});
 </script></body></html>
