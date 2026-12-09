@@ -116,7 +116,7 @@ function draw(d){
  const rs=$('#rs');rs.textContent='';
  if(s.resume_url){const a=E('a','btn p','Download CV');a.href=s.resume_url;a.target='_blank';a.rel='noopener noreferrer';rs.append(a)}else{const b=E('button','btn p cv-download-disabled','Download CV');b.type='button';b.disabled=true;rs.append(b,E('p','resume-empty','CV coming soon — check back shortly.'))}
  const wa=s.whatsapp?(/^https?:/.test(s.whatsapp)?s.whatsapp:'https://wa.me/'+s.whatsapp.replace(/\D/g,'')):'';
- const L=[['WhatsApp',wa],['Email',s.email?'mailto:'+s.email:''],['LinkedIn',s.linkedin],['Instagram',s.instagram],[s.other_label||'Other',s.other_url]];
+ const L=[['WhatsApp',wa],['Email',s.email?'mailto:'+s.email:''],['LinkedIn',s.linkedin],['Instagram',s.instagram]];
  const cg=$('#cg'),fs=$('#fs');cg.textContent='';fs.textContent='';
  L.forEach(([n,h])=>{const a=E(h?'a':'div','ct'+(h?'':' off'));if(h){a.href=h;if(h.startsWith('http')){a.target='_blank';a.rel='noopener noreferrer'}const f=E('a','',n);f.href=h;fs.append(f)}
   a.append(E('b','',n),E('small','',h?'Open':'Not set yet'));cg.append(a)});
