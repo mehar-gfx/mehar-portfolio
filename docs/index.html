@@ -47,6 +47,24 @@ footer{border-top:1px solid var(--ln);padding:44px 0;color:var(--t2);font-size:1
 @media(hover:hover) and (pointer:fine){#cu{display:block}}
 @media(max-width:760px){nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:18px 22px;border-bottom:1px solid var(--ln)}nav ul.o{display:flex}#mb{display:block}.ab{grid-template-columns:1fr}section{padding:70px 0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}#ld .wm span{opacity:1;transform:none}.rv{opacity:1;transform:none}#cu{display:none!important}}
+
+/* CV section copied from the original MEHAR GFX portfolio */
+.resume-section{padding:20px 0 135px}
+.resume-card{min-height:330px;border:1px solid var(--ln);background:linear-gradient(105deg,#101827,#0c131e 70%);display:flex;justify-content:space-between;align-items:center;padding:55px 8%;position:relative;overflow:hidden}
+.resume-copy{max-width:450px;position:relative;z-index:1}
+.cv-kicker{font:10px "DM Mono",monospace;letter-spacing:.12em;color:var(--t2)}
+.resume-copy h2{font-size:48px;line-height:1.02;margin:17px 0 0}
+.resume-copy h2 em{font-style:normal;color:transparent;-webkit-text-stroke:1px rgba(225,236,251,.72)}
+.resume-copy>p{font-size:12px;color:var(--t2);line-height:1.8;margin:20px 0 22px;max-width:360px}
+.resume-art{width:250px;height:245px;border:1px solid rgba(84,223,255,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(7deg);background:linear-gradient(150deg,rgba(84,223,255,.08),transparent);box-shadow:0 0 80px rgba(67,139,255,.09);flex:none}
+.resume-art>span{font-size:92px;line-height:1;font-weight:800;letter-spacing:-.1em;color:transparent;-webkit-text-stroke:1px var(--c)}
+.resume-bars{width:90px;display:grid;gap:5px;margin:10px 0 13px}
+.resume-bars i{height:2px;background:rgba(84,223,255,.3)}
+.resume-bars i:nth-child(2){width:75%}.resume-bars i:nth-child(3){width:90%}.resume-bars i:nth-child(4){width:60%}.resume-bars i:nth-child(5){width:82%}
+.resume-art small{text-align:center;font:7px/1.7 "DM Mono",monospace;letter-spacing:.12em;color:var(--t2)}
+.resume-empty{display:block;font-size:11px;color:#8391a4}
+#rs>p.resume-empty{margin:0}
+@media(max-width:760px){.resume-section{padding:20px 0 90px}.resume-card{padding:38px 25px;min-height:450px;align-items:flex-start}.resume-copy h2{font-size:43px}.resume-art{position:absolute;width:140px;height:150px;right:25px;bottom:28px;opacity:.55}.resume-art>span{font-size:56px}}
 </style></head><body>
 <div id="ld" role="status" aria-label="Loading"><div class="wm" aria-hidden="true"><span style="--i:0">M</span><span style="--i:1">E</span><span style="--i:2">H</span><span style="--i:3">A</span><span style="--i:4">R</span></div><i></i><small>CRAFTING YOUR EXPERIENCE</small></div>
 <div id="cu"></div>
@@ -56,7 +74,7 @@ footer{border-top:1px solid var(--ln);padding:44px 0;color:var(--t2);font-size:1
 <section id="about"><div class="w rv"><h2>About me</h2><div class="ab"><div class="im" id="aim"></div><div><p id="ai"></p><p id="abio"></p><div class="tg" id="sk"></div></div></div></div></section>
 <section id="services" style="background:#0a0f19"><div class="w rv"><h2>Services</h2><div class="grid" id="sv"></div></div></section>
 <section id="work"><div class="w rv"><h2>Portfolio</h2><div class="fl" id="fl"></div><div class="grid" id="pj"></div></div></section>
-<section id="resume" style="background:#0a0f19"><div class="w rv"><h2>Resume</h2><div id="rs"></div></div></section>
+<section class="resume-section" id="resume" style="background:#0a0f19"><div class="w rv"><div class="resume-card"><div class="resume-copy"><span class="cv-kicker">THE DETAILS / 04</span><h2>A closer look<br>at my <em>journey.</em></h2><p>Want to know more about my experience and capabilities? Download my CV below.</p><div id="rs"></div></div><div class="resume-art" aria-hidden="true"><span>CV</span><div class="resume-bars"><i></i><i></i><i></i><i></i><i></i></div><small>MEHAR GFX<br>CREATIVE PROFILE</small></div></div></div></section>
 <section id="contact"><div class="w rv"><h2>Let's work together</h2><div class="grid" id="cg"></div></div></section>
 </main>
 <footer><div class="w"><div><div class="wm s">MEHAR<b> GFX</b></div><p id="ft"></p><p>© <span id="yr"></span> MEHAR GFX</p></div><div id="fs"></div><a href="#home" class="btn">Back to top</a></div></footer>
@@ -82,7 +100,7 @@ function draw(d){
   fl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.textContent===cat))};
  fl.textContent='';['All',...CATS].forEach(c=>{const b=E('button','',c);b.onclick=()=>show(c);fl.append(b)});show('All');
  const rs=$('#rs');rs.textContent='';
- if(s.resume_url){const a=E('a','btn p','Download CV');a.href=s.resume_url;a.target='_blank';a.rel='noopener noreferrer';rs.append(a)}else rs.append(E('p','','Resume placeholder — add your CV link here.'));
+ if(s.resume_url){const a=E('a','btn p','Download CV');a.href=s.resume_url;a.target='_blank';a.rel='noopener noreferrer';rs.append(a)}else rs.append(E('p','resume-empty','CV coming soon — check back shortly.'));
  const wa=s.whatsapp?(/^https?:/.test(s.whatsapp)?s.whatsapp:'https://wa.me/'+s.whatsapp.replace(/\D/g,'')):'';
  const L=[['WhatsApp',wa],['Email',s.email?'mailto:'+s.email:''],['LinkedIn',s.linkedin],['Instagram',s.instagram],[s.other_label||'Other',s.other_url]];
  const cg=$('#cg'),fs=$('#fs');cg.textContent='';fs.textContent='';
