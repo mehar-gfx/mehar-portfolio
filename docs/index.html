@@ -113,7 +113,7 @@ function draw(d){
  const sk=$('#sk');sk.textContent='';s.about_skills.split(',').map(x=>x.trim()).filter(Boolean).forEach(x=>sk.append(E('b','',x)));
  const sv=$('#sv');sv.textContent='';it.filter(i=>i.kind==='service').forEach(i=>{const c=E('div','sv');c.append(E('span','',i.icon||'◆'),E('h3','',i.title),E('p','',i.body));sv.append(c)});
  let pr=it.filter(i=>i.kind==='project');
- if(!pr.length)pr=CATS.slice(0,3).map(c=>({title:'Demo project (placeholder)',body:'Add your real work here.',category:c}));
+ if(!pr.length)pr=CATS.slice(0,3).map(c=>({title:'Demo project (placeholder)',body:'Add your real work here.',category:c,image:c==='Logo Design'?'./assets/logo-design-thumbnail.jpg':''}));
  const fl=$('#fl'),pj=$('#pj');
  const show=cat=>{pj.textContent='';pr.filter(p=>cat==='All'||p.category===cat).forEach(p=>{const a=E(p.url?'a':'div','pj');if(p.url){a.href=p.url;a.target='_blank';a.rel='noopener noreferrer'}
   const th=E('div','th');if(p.image){const g=E('img');g.src=p.image;g.alt=p.title;g.loading='lazy';th.append(g)}
